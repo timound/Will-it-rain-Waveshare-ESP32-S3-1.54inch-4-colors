@@ -1,0 +1,21 @@
+# Personal settings (Wi-Fi, location)
+WeatherMascots/config.h
+
+# Third-party Waveshare driver copied by scripts/fetch_waveshare_driver.sh
+WeatherMascots/EPD_*
+WeatherMascots/DEV_Config.*
+WeatherMascots/GUI_Paint.*
+WeatherMascots/Debug.h
+WeatherMascots/font*.c
+WeatherMascots/fonts.h
+WeatherMascots/ImageData.*
+third_party/
+
+# Build / editor files
+build/
+.vscode/
+.idea/
+.DS_Store
+*.bin
+*.elf
+*.map
