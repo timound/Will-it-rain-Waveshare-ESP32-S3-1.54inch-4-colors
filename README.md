@@ -1,4 +1,4 @@
-# epaper-weather-mascots
+# Will it rain? ePaper
 
 Station météo sur écran e-paper 4 couleurs : un nuage ou un soleil à bouille humoristique annonce le temps de la plage 7 h-9 h (ou des deux prochaines heures sur demande), avec température, vent, probabilité de pluie et une barre horaire pour la journée. L'ESP32-S3 dort la plupart du temps et ne se réveille qu'une fois par jour.
 
@@ -113,8 +113,8 @@ Les personnages sont dessinés par le code à partir de formes simples (cercles,
 ### 1. Récupérer le projet
 
 ```bash
-git clone https://github.com/<votre-compte>/epaper-weather-mascots.git
-cd epaper-weather-mascots
+git clone https://github.com/timound/Will-it-rain-Waveshare-ESP32-S3-1.54inch-4-colors.git
+cd Will-it-rain-Waveshare-ESP32-S3-1.54inch-4-colors
 ```
 
 ### 2. Récupérer le pilote Waveshare
@@ -211,7 +211,7 @@ Autonomie : elle dépend de la batterie et de la consommation en veille de la ca
 ## Structure du dépôt
 
 ```
-epaper-weather-mascots/
+Will-it-rain-Waveshare-ESP32-S3-1.54inch-4-colors/
 ├── WeatherMascots/
 │   ├── WeatherMascots.ino     croquis principal
 │   └── config.example.h       modèle de configuration (copier en config.h)
